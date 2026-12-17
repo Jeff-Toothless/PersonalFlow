@@ -1,0 +1,27 @@
+node_modules
+dist
+.DS_Store
+*.local
+coverage
+work
+*.tsbuildinfo
+vite.config.js
+vite.config.js.map
+vite.config.d.ts
+vite.config.d.ts.map
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+.auth/
+.credentials/
+credentials*.json
+*.pem
+*.key
+
+# PersonalFlow exports may contain private personal data
+personalflow-backup-*.json
+personalflow-backups/
+
